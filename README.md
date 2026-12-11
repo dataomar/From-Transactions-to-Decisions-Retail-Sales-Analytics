@@ -21,7 +21,7 @@ Revenue is concentrated and unmonitored:
 - Investigate high-return products (quality, description or packaging issues).
 - One shared source of truth for the team.
 
-## Data cleaning (sql/01_load_and_clean.sql)
+## Data cleaning 
 | Issue | Action |
 |---|---|
 | 5,200 exact duplicate rows | removed with `SELECT DISTINCT` |
