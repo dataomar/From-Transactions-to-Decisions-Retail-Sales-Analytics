@@ -1,6 +1,5 @@
 # Findings: Retail Sales Performance Analysis
 
-![Dashboard preview](dashboard.png)
 
 Data: 531,146 cleaned transaction lines (1 Dec 2018 – 9 Dec 2019). Net revenue = sales minus cancellations. See `sql/01_load_and_clean.sql` for how the data was cleaned. Queries below are written for SQLite; small syntax changes are needed for MySQL (for example `STR_TO_DATE` for dates and `DATEDIFF` instead of `julianday`).
 
