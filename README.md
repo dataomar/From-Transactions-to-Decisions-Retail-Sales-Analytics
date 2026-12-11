@@ -1,4 +1,4 @@
-# From-Transactions-to-Decisions-Retail-Sales-Analytics
+# From Transactions to Decisions Retail Sales Analytics
 # Retail Sales Performance Dashboard (SQL)
 
 **Data:** `Sales_Transaction_v_4a.csv` — 536,350 transaction lines, 3,768 products, 38 countries, 1 Dec 2018 – 9 Dec 2019.
