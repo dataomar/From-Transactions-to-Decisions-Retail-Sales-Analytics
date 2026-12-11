@@ -39,7 +39,6 @@ pip install pandas
 python load_data.py          # builds data/processed/retail.db
 sqlite3 data/processed/retail.db < sql/02_analysis.sql
 ```
-Open `retail_dashboard.html` for the dashboard.
 
 ## Caveats
 - December 2019 is partial (ends 9 Dec), so the Dec drop is not a real decline.
